@@ -1,0 +1,15 @@
+package com.hcl;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+public class MainClass {
+	public static void main(String[] args) {
+		
+		ApplicationContext context=new ClassPathXmlApplicationContext("welcome.xml");
+		
+		Welcome welcome=(Welcome)context.getBean(Welcome.class);
+		
+		System.out.println(welcome.sayHi());
+	}
+}

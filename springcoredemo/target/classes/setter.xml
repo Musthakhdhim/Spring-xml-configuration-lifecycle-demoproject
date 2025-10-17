@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!--setter injection-->
+  
+    <bean id="carr" class="com.hcl.setter.Car">
+    	<property name="name" value="porsche"></property>
+    	<property name="model" value="911"></property>
+    </bean>
+   <!--  
+    <bean id="user" class="com.hcl.setter.User">
+    	<property name="username" value="musthak"></property>
+    	<property name="car" ref="car"></property>
+    </bean>
+    --> 
+    
+    <!-- different type of autowire  byName and byType -->
+    
+    <bean id="user" class="com.hcl.setter.User" autowire="byType">
+    	<property name="username" value="musthak"></property>
+    </bean>
+
+    
+    <!--constructor injection-->
+   <!--   
+    <bean id="car" class="com.hcl.setter.Car">
+    	<constructor-arg name="name" value="porsche"/>
+    	<constructor-arg name="model" value="911"/>
+    </bean>
+    
+    <bean id="user" class="com.hcl.setter.User">
+    	<constructor-arg name="username" value="musthak"/>
+    	<constructor-arg name="car" ref="car"/>
+    </bean>
+    
+    -->
+    
+
+</beans>
